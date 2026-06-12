@@ -63,6 +63,14 @@
   ],
   "author": "Hareram Ray <hareramray325@gmail.com>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hareramray/vue-lasso.git"
+  },
+  "homepage": "https://github.com/hareramray/vue-lasso#readme",
+  "bugs": {
+    "url": "https://github.com/hareramray/vue-lasso/issues"
+  },
   "devDependencies": {
     "@types/node": "^25.9.3",
     "@vitejs/plugin-vue": "^6.0.7",
